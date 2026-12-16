@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.28.0"
+  version: "0.29.0"
 
 package:
   name: topo-tools
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/topo-tools/topo_tools-${{ version }}.tar.gz
-  sha256: 71d40a716398449c22195925b445c9bf3dd878f17f7d7751e32a655a6b90cf7b
+  sha256: 7fa6819f1d765b6d8726a6054a038e3d5e120da1faf4b5af8c91911a8f7cc9ce
 
 build:
   number: 0
